@@ -1,0 +1,21 @@
+# Virtual environment
+personal/
+venv/
+.venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Model / cache files
+.cache/
+*.bin
+*.pt
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
